@@ -1,2 +1,122 @@
-# sistema-gestion-hospitalaria-java
-Sistema de gestión hospitalaria desarrollado en Java aplicando programación orientada a objetos, relaciones entre entidades, validaciones y gestión de citas médicas.
+# Sistema de Gestión Hospitalaria – Java
+
+Sistema desarrollado como Trabajo Integrador de Programación II de la Tecnicatura Universitaria en Programación de la Universidad Tecnológica Nacional (UTN).
+
+## Descripción
+
+Aplicación orientada a objetos que modela la gestión de una institución hospitalaria mediante entidades relacionadas y servicios encargados de administrar la lógica del sistema.
+
+El proyecto contempla la administración de pacientes, médicos, hospitales, departamentos, salas, historias clínicas, matrículas y citas médicas.
+
+## Tecnologías utilizadas
+
+- Java 17
+- Maven
+- NetBeans
+- Git y GitHub
+
+## Arquitectura del proyecto
+
+El código se encuentra organizado en paquetes según las responsabilidades de cada componente.
+
+| Paquete | Responsabilidad |
+|---|---|
+| `entidades` | Modelado de las entidades hospitalarias |
+| `enums` | Enumeraciones para estados y categorías |
+| `excepciones` | Manejo de excepciones personalizadas |
+| `servicios` | Lógica y administración de citas |
+
+## Conceptos de programación aplicados
+
+- Programación orientada a objetos.
+- Encapsulamiento.
+- Herencia.
+- Polimorfismo.
+- Interfaces.
+- Enumeraciones.
+- Colecciones.
+- Excepciones personalizadas.
+- Validación de datos.
+- Relaciones entre objetos.
+
+## Funcionalidades modeladas
+
+- Gestión de pacientes y médicos.
+- Administración de hospitales y departamentos.
+- Organización de salas.
+- Gestión de historias clínicas.
+- Administración de matrículas profesionales.
+- Programación y administración de citas médicas.
+- Validación de disponibilidad de médicos y salas.
+- Control de superposición de citas.
+
+## Pruebas y validaciones
+
+El proyecto incorpora un ejecutor de pruebas denominado `MainPruebas.java`, que permite verificar el comportamiento de las entidades, servicios y reglas de negocio.
+
+**Resultado de ejecución: 106 de 106 verificaciones correctas.**
+
+Las pruebas contemplan:
+
+- Enumeraciones.
+- Herencia y comportamiento de personas.
+- Validaciones.
+- Matrículas.
+- Historias clínicas.
+- Relaciones entre hospitales y entidades.
+- Departamentos, médicos y salas.
+- Gestión de citas.
+- Programación de citas.
+- Reglas de disponibilidad.
+
+## Estructura de ejecución
+
+### Requisitos
+
+- JDK 17 o superior.
+- Apache Maven.
+- NetBeans (opcional).
+
+### Ejecución desde NetBeans
+
+1. Descomprimir el proyecto.
+2. Seleccionar File → Open Project.
+3. Abrir la carpeta que contiene `pom.xml`.
+4. Esperar a que Maven cargue el proyecto.
+5. Ejecutar `org.jcr.MainPruebas`.
+
+### Ejecución desde terminal
+
+Compilar:
+
+```bash
+mvn clean compile
+```
+
+Ejecutar las verificaciones:
+
+```bash
+mvn exec:java
+```
+
+## Posibles mejoras futuras
+
+- Incorporar persistencia mediante una base de datos.
+- Desarrollar una interfaz gráfica.
+- Implementar operaciones CRUD completas.
+- Incorporar pruebas automatizadas con JUnit.
+- Agregar documentación técnica y diagramas UML.
+
+## Aprendizajes
+
+Este trabajo permitió aplicar fundamentos de programación orientada a objetos mediante el diseño de entidades, la definición de relaciones entre clases y la implementación de reglas de negocio.
+
+También permitió trabajar con excepciones, interfaces, enumeraciones, colecciones y organización modular del código.
+
+## Autora
+
+Mayra Palacios
+
+Tecnicatura Universitaria en Programación – UTN.
+
+Trabajo Integrador de Programación II.
