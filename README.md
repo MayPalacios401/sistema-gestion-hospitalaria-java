@@ -129,13 +129,14 @@ El diseño del sistema se documenta mediante dos diagramas UML que representan s
 
 Representa las principales clases del dominio hospitalario, sus atributos y las relaciones entre pacientes, médicos, hospitales, departamentos, salas y citas.
 
-![Diagrama UML de entidades](diagramas/01_diagrama_entidades.png)
+![Diagrama UML de entidades](capturas/01_diagrama_entidades.png)
+
 
 ### 2. Diagrama de servicios y lógica de negocio
 
 Representa la arquitectura de servicios, la implementación de la interfaz `CitaService`, las validaciones y el manejo de excepciones personalizadas.
 
-![Diagrama UML de servicios](diagramas/02_diagrama_servicios.png)
+![Diagrama UML de servicios](capturas/02_diagrama_servicios.png)
 
 ## Posibles mejoras futuras
 
