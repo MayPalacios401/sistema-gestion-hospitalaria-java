@@ -11,8 +11,9 @@ El proyecto contempla la administración de pacientes, médicos, hospitales, dep
 ## Tecnologías utilizadas
 
 - Java 17
-- Maven
+- Apache Maven 3.10.3
 - NetBeans
+- Visual Studio Code
 - Git y GitHub
 
 ## Arquitectura del proyecto
@@ -54,22 +55,26 @@ El código se encuentra organizado en paquetes según las responsabilidades de c
 
 El proyecto incorpora un ejecutor de pruebas denominado `MainPruebas.java`, que permite verificar el comportamiento de las entidades, servicios y reglas de negocio.
 
-**Resultado de ejecución: 106 de 106 verificaciones correctas.**
+**Resultado: 106 de 106 verificaciones correctas.**
 
 Las pruebas contemplan:
 
 - Enumeraciones.
 - Herencia y comportamiento de personas.
-- Validaciones.
-- Matrículas.
+- Validaciones de datos.
+- Matrículas profesionales.
 - Historias clínicas.
 - Relaciones entre hospitales y entidades.
 - Departamentos, médicos y salas.
 - Gestión de citas.
 - Programación de citas.
-- Reglas de disponibilidad.
+- Reglas de disponibilidad de médicos y salas.
 
-  ## Evidencias de ejecución
+### Resultado de ejecución
+
+Todas las pruebas fueron ejecutadas correctamente, sin verificaciones fallidas.
+
+## Evidencias de ejecución
 
 A continuación se presentan capturas de las pruebas realizadas sobre el sistema de gestión hospitalaria.
 
@@ -77,19 +82,19 @@ A continuación se presentan capturas de las pruebas realizadas sobre el sistema
 
 Evidencia de la ejecución del conjunto de pruebas del proyecto, con 106 verificaciones exitosas.
 
-![Verificación de ejecución](capturas/pruebas/Verificación%20de%20ejecución.png)
+[Verificación de ejecución](https://github.com/MayPalacios401/sistema-gestion-hospitalaria-java/blob/main/capturas/pruebas/Verificaci%C3%B3n%20de%20ejecuci%C3%B3n.png)
 
 ### 2. Pruebas de gestión de citas
 
 Evidencia de las pruebas relacionadas con la programación de citas médicas, disponibilidad de profesionales y asignación de salas.
 
-![Pruebas de gestión de citas](capturas/pruebas/Prueba%20de%20gestión%20de%20cita.png)
+[Pruebas de gestión de citas](https://github.com/MayPalacios401/sistema-gestion-hospitalaria-java/blob/main/capturas/pruebas/Prueba%20de%20gesti%C3%B3n%20de%20cita.png)
 
 ### 3. Validaciones y excepciones
 
 Evidencia de los controles implementados y del manejo de excepciones ante situaciones inválidas.
 
-![Validaciones y excepciones](capturas/pruebas/Validaciones%20y%20excepciones.png)
+[Validaciones y excepciones](https://github.com/MayPalacios401/sistema-gestion-hospitalaria-java/blob/main/capturas/pruebas/Validaciones%20y%20excepciones.png)
 
 ## Estructura de ejecución
 
@@ -97,19 +102,18 @@ Evidencia de los controles implementados y del manejo de excepciones ante situac
 
 - JDK 17 o superior.
 - Apache Maven.
-- NetBeans (opcional).
+- NetBeans o Visual Studio Code (opcional).
 
-### Ejecución desde NetBeans
+### Ejecución desde un IDE
 
-1. Descomprimir el proyecto.
-2. Seleccionar File → Open Project.
-3. Abrir la carpeta que contiene `pom.xml`.
-4. Esperar a que Maven cargue el proyecto.
-5. Ejecutar `org.jcr.MainPruebas`.
+1. Descomprimir o clonar el proyecto.
+2. Abrir la carpeta que contiene el archivo `pom.xml`.
+3. Esperar a que Maven cargue las dependencias.
+4. Ejecutar la clase `org.jcr.MainPruebas`.
 
 ### Ejecución desde terminal
 
-Compilar:
+Compilar el proyecto:
 
 ```bash
 mvn clean compile
@@ -118,7 +122,7 @@ mvn clean compile
 Ejecutar las verificaciones:
 
 ```bash
-mvn exec:java
+java -cp target/classes org.jcr.MainPruebas
 ```
 
 ## Diagramas UML
@@ -130,7 +134,6 @@ El diseño del sistema se documenta mediante dos diagramas UML que representan s
 Representa las principales clases del dominio hospitalario, sus atributos y las relaciones entre pacientes, médicos, hospitales, departamentos, salas y citas.
 
 ![Diagrama UML de entidades](capturas/01_diagrama_entidades.png)
-
 
 ### 2. Diagrama de servicios y lógica de negocio
 
@@ -144,7 +147,6 @@ Representa la arquitectura de servicios, la implementación de la interfaz `Cita
 - Desarrollar una interfaz gráfica.
 - Implementar operaciones CRUD completas.
 - Incorporar pruebas automatizadas con JUnit.
-- Agregar documentación técnica y diagramas UML.
 
 ## Aprendizajes
 
@@ -154,8 +156,9 @@ También permitió trabajar con excepciones, interfaces, enumeraciones, coleccio
 
 ## Autora
 
-Mayra Palacios
+**Mayra Palacios**
 
 Tecnicatura Universitaria en Programación – UTN.
 
 Trabajo Integrador de Programación II.
+
