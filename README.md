@@ -69,6 +69,28 @@ Las pruebas contemplan:
 - Programación de citas.
 - Reglas de disponibilidad.
 
+  ## Evidencias de ejecución
+
+A continuación se presentan capturas de las pruebas realizadas sobre el sistema de gestión hospitalaria.
+
+### 1. Verificación general de ejecución
+
+Evidencia de la ejecución del conjunto de pruebas del proyecto, con 106 verificaciones exitosas.
+
+![Verificación de ejecución](capturas/pruebas/Verificación%20de%20ejecución.png)
+
+### 2. Pruebas de gestión de citas
+
+Evidencia de las pruebas relacionadas con la programación de citas médicas, disponibilidad de profesionales y asignación de salas.
+
+![Pruebas de gestión de citas](capturas/pruebas/Prueba%20de%20gestión%20de%20cita.png)
+
+### 3. Validaciones y excepciones
+
+Evidencia de los controles implementados y del manejo de excepciones ante situaciones inválidas.
+
+![Validaciones y excepciones](capturas/pruebas/Validaciones%20y%20excepciones.png)
+
 ## Estructura de ejecución
 
 ### Requisitos
